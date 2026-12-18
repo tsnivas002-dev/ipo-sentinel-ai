@@ -1,0 +1,48 @@
+name: Build IPO prospectus reports
+
+on:
+  workflow_dispatch:
+  schedule:
+    # 21:05 India time. The source IPO dataset is refreshed once per day.
+    - cron: "35 15 * * *"
+  push:
+    paths:
+      - "research_engine.py"
+      - "requirements.txt"
+      - ".github/workflows/build-ipo-reports.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ipo-research-reports
+  cancel-in-progress: false
+
+jobs:
+  build-reports:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+      - name: Build source-linked evidence reports
+        run: python research_engine.py
+      - name: Commit generated reports
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/reports.json
+          if git diff --cached --quiet; then
+            echo "No report changes to commit."
+          else
+            git commit -m "Update automated IPO research reports"
+            git push
+          fi
