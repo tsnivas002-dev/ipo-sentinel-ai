@@ -1,21 +1,17 @@
-# IPO Sentinel AI – free GitHub Pages edition
+# IPO Sentinel AI – Phase 1 live IPO feed
 
-This is a static, mobile-friendly website. It is designed to be hosted for free using GitHub Pages.
+This is a static GitHub Pages dashboard. It retrieves the latest available IPO calendar JSON directly from Rahul Gokhale’s public API (`https://rahulgokhale.in/api/v1/ipos/latest.json`). The API documentation says it is free, requires no key, allows browser CORS access, and is refreshed once daily. Please credit the source and verify material details against the original NSE, BSE and SEBI documents.
 
-## Publish it (no software installation needed)
-1. Create a free account at https://github.com/join.
-2. On GitHub, create a **public** repository named `ipo-sentinel-ai`.
-3. Open the new repository and choose **Add file → Upload files**.
-4. Upload `index.html`, `styles.css`, `app.js` and `README.md` from this folder.
-5. Select **Commit changes**.
-6. Open **Settings → Pages**.
-7. Under **Build and deployment**, select **Deploy from a branch**.
-8. Select branch `main` and folder `/ (root)`, then save.
-9. Wait for publishing. Your website address will be `https://YOUR-GITHUB-USERNAME.github.io/ipo-sentinel-ai/`.
+## Update your existing GitHub Pages site
+1. Extract this ZIP.
+2. Open your `ipo-sentinel-ai` repository in GitHub.
+3. Choose **Add file → Upload files**.
+4. Upload and replace `index.html`, `app.js`, `styles.css`, and `README.md` from this folder.
+5. Commit the changes to `main`. GitHub Pages will redeploy automatically.
 
-## Important
-This is a static demo. The sample IPOs and figures are fictional. It does not connect to live NSE/BSE/SEBI data, does not run a Python backend, does not have a database or background scheduler, and does not provide an AI model. The IPO analyzer is an illustrative calculation based on values you enter. Do not treat it as investment advice.
-
-GitHub Pages sites are public. Do not upload API keys, passwords, private documents or personal financial data.
-
-Official guide: https://docs.github.com/en/pages/quickstart
+## Important limitations
+- This phase connects only the IPO calendar feed. Stock prices, financial statements, subscription data and AI prospectus analysis are not yet connected.
+- The feed is third-party curated data, not a direct official exchange API. Its own documentation says original SEBI/exchange documents prevail.
+- If the source is unavailable or its schema changes, the dashboard shows a feed error and does not fall back to fictional IPO records.
+- No broker login or API key is required for this phase.
+- This is research software, not investment advice.
