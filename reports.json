@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "generated_at": null,
+  "as_of_date": null,
+  "source": "https://rahulgokhale.in/api/v1/ipos/latest.json",
+  "source_home": "https://rahulgokhale.in/api/",
+  "source_updated_at": null,
+  "issue_count_in_feed": 0,
+  "open_issue_count": 0,
+  "report_count": 0,
+  "risk_methodology": "Risk score withheld until a minimum set of verified quantitative metrics and disclosures is available.",
+  "reports": []
+}
