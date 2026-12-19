@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T03:20:16+05:30",
+  "generated_at": "2026-12-19T21:32:26+05:30",
   "as_of_date": "2026-12-19",
   "source": "https://rahulgokhale.in/api/v1/ipos/latest.json",
   "source_home": "https://rahulgokhale.in/api/",
@@ -46,7 +46,7 @@
       },
       "source": "https://rahulgokhale.in/api/",
       "documents": [],
-      "generated_at": "2026-12-19T03:20:08+05:30",
+      "generated_at": "2026-12-19T21:32:16+05:30",
       "risk_score": null,
       "risk_band": "Not rated",
       "score_status": "INSUFFICIENT_VERIFIED_METRICS",
@@ -99,7 +99,7 @@
           "filed_on": null
         }
       ],
-      "generated_at": "2026-12-19T03:20:08+05:30",
+      "generated_at": "2026-12-19T21:32:16+05:30",
       "risk_score": null,
       "risk_band": "Not rated",
       "score_status": "INSUFFICIENT_VERIFIED_METRICS",
@@ -152,7 +152,7 @@
           "filed_on": null
         }
       ],
-      "generated_at": "2026-12-19T03:20:10+05:30",
+      "generated_at": "2026-12-19T21:32:19+05:30",
       "risk_score": null,
       "risk_band": "Not rated",
       "score_status": "INSUFFICIENT_VERIFIED_METRICS",
@@ -205,7 +205,7 @@
           "filed_on": null
         }
       ],
-      "generated_at": "2026-12-19T03:20:11+05:30",
+      "generated_at": "2026-12-19T21:32:20+05:30",
       "risk_score": null,
       "risk_band": "Not rated",
       "score_status": "INSUFFICIENT_VERIFIED_METRICS",
@@ -252,7 +252,7 @@
       },
       "source": "https://rahulgokhale.in/api/",
       "documents": [],
-      "generated_at": "2026-12-19T03:20:12+05:30",
+      "generated_at": "2026-12-19T21:32:22+05:30",
       "risk_score": null,
       "risk_band": "Not rated",
       "score_status": "INSUFFICIENT_VERIFIED_METRICS",
@@ -310,7 +310,7 @@
           "filed_on": null
         }
       ],
-      "generated_at": "2026-12-19T03:20:13+05:30",
+      "generated_at": "2026-12-19T21:32:22+05:30",
       "risk_score": null,
       "risk_band": "Not rated",
       "score_status": "INSUFFICIENT_VERIFIED_METRICS",
@@ -363,7 +363,7 @@
           "filed_on": null
         }
       ],
-      "generated_at": "2026-12-19T03:20:15+05:30",
+      "generated_at": "2026-12-19T21:32:25+05:30",
       "risk_score": null,
       "risk_band": "Not rated",
       "score_status": "INSUFFICIENT_VERIFIED_METRICS",
