@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T21:52:59+05:30",
-  "as_of_date": "2026-12-28",
+  "generated_at": "2026-12-29T21:53:49+05:30",
+  "as_of_date": "2026-12-29",
   "source": "https://rahulgokhale.in/api/v1/ipos/latest.json",
   "source_home": "https://rahulgokhale.in/api/",
-  "source_updated_at": "2026-12-27T00:37+05:30",
+  "source_updated_at": "2026-12-29T05:28+05:30",
   "issue_count_in_feed": 118,
   "open_issue_count": 4,
   "report_count": 4,
@@ -46,7 +46,7 @@
       },
       "source": "https://rahulgokhale.in/api/",
       "documents": [],
-      "generated_at": "2026-12-28T21:52:50+05:30",
+      "generated_at": "2026-12-29T21:53:42+05:30",
       "risk_score": null,
       "risk_band": "Not rated",
       "score_status": "INSUFFICIENT_VERIFIED_METRICS",
@@ -99,7 +99,7 @@
           "filed_on": null
         }
       ],
-      "generated_at": "2026-12-28T21:52:50+05:30",
+      "generated_at": "2026-12-29T21:53:42+05:30",
       "risk_score": null,
       "risk_band": "Not rated",
       "score_status": "INSUFFICIENT_VERIFIED_METRICS",
@@ -160,9 +160,14 @@
           "kind": "ADDENDUM",
           "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/oswal-cables-limited-addendum-drhp_106389.html",
           "filed_on": "2026-12-11"
+        },
+        {
+          "kind": "ADDENDUM",
+          "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/oswal-cables-limited-addendum-to-rhp_106501.html",
+          "filed_on": "2026-12-24"
         }
       ],
-      "generated_at": "2026-12-28T21:52:53+05:30",
+      "generated_at": "2026-12-29T21:53:44+05:30",
       "risk_score": null,
       "risk_band": "Not rated",
       "score_status": "INSUFFICIENT_VERIFIED_METRICS",
@@ -171,7 +176,7 @@
       "coverage": {},
       "findings": [],
       "document_status": "DOWNLOAD_OR_EXTRACTION_FAILED",
-      "extraction_note": "RHP: The linked document is not a directly downloadable PDF | ADDENDUM: The linked document is not a directly downloadable PDF | ADDENDUM: The linked document is not a directly downloadable PDF"
+      "extraction_note": "RHP: The linked document is not a directly downloadable PDF | ADDENDUM: The linked document is not a directly downloadable PDF | ADDENDUM: The linked document is not a directly downloadable PDF | ADDENDUM: The linked document is not a directly downloadable PDF"
     },
     {
       "id": "conceptiatechnologies",
@@ -209,7 +214,7 @@
       },
       "source": "https://rahulgokhale.in/api/",
       "documents": [],
-      "generated_at": "2026-12-28T21:52:58+05:30",
+      "generated_at": "2026-12-29T21:53:48+05:30",
       "risk_score": null,
       "risk_band": "Not rated",
       "score_status": "INSUFFICIENT_VERIFIED_METRICS",
